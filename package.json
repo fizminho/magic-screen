@@ -21,12 +21,12 @@
     "@passwordless-id/webauthn": "2.4.1"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261121.1",
+    "@cloudflare/workers-types": "^5.20261128.1",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.4",
     "typescript": "~5.6.2",
     "vite": "^6.0.1",
-    "wrangler": "^4.0.0"
+    "wrangler": "^4.169.0"
   }
 }
